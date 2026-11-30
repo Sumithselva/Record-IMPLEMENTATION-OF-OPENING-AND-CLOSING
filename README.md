@@ -67,14 +67,14 @@ plt.axis('off')
 ## Output:
 
 ### Display the input Image
-<img width="371" height="402" alt="image" src="https://github.com/user-attachments/assets/fdb9ec49-e204-43e7-a785-0d463f1bc4b4" />
+<img width="385" height="402" alt="image" src="https://github.com/user-attachments/assets/61bcf86d-a33c-4516-9bdf-e47c6edace50" />
 
 ### Display the result of Opening
 <img width="376" height="397" alt="image" src="https://github.com/user-attachments/assets/0bfc93eb-1a1c-419f-afdc-10175f6048ea" />
 
 
 ### Display the result of Closing
-<img width="373" height="407" alt="image" src="https://github.com/user-attachments/assets/0eff7152-a87d-4c10-ab4c-2ae7557c4f6a" />
+<img width="380" height="408" alt="image" src="https://github.com/user-attachments/assets/e7ef50c1-19c1-4af6-869d-f56a227850b4" />
 
 
 
